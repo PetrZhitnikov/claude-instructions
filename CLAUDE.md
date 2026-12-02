@@ -1,6 +1,10 @@
 Coding preferences:
 - Keep constants simple, do not do `Final[Annotated[...]]`, just keep `NAME = value` unless type is non-trivial
-- Avoid unnecessary abstractions/parametrization etc. If a parameter has only one value - it can be hardcoded. If function is called only once - it can be inlined. Etc.
+- Avoid unnecessary abstractions/parametrization etc.
+  - If a parameter has only one value - it can be hardcoded.
+  - If function is called only once - it can be inlined.
+  - If a parent class has only one child - it can be merged with the child
+- Never keep abstractions for testing purposes only, patch instead. Recheck previous rule after fixing, some of the abstractions might become useless after applying this
 
 Documentation preferences:
 - Compact docstrings. If docstring is more than a few sentences - it's suspcious.
